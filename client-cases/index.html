@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Як відстояти дизайн-рішення в розмові із замовником</title>
+  <link rel="stylesheet" href="preview.css">
+  <script src="preview.js" defer></script>
+</head>
+<body class="cases-page">
+  <header>
+    <a href="../">← Усі теми</a>
+    <h1>Як відстояти дизайн-рішення в розмові із замовником</h1>
+  </header>
+  <main>
+    <section id="preview-locked" class="cases-locked">
+      <p>Чотири кейси доступні для попереднього перегляду за паролем.</p>
+      <button class="preview-submit" type="button" data-preview-trigger aria-haspopup="dialog">Ввести пароль</button>
+    </section>
+    <div id="preview-content" class="cases-content" hidden></div>
+  </main>
+<dialog id="client-cases-dialog" class="preview-dialog" aria-labelledby="preview-title">
+  <button class="preview-close" type="button" aria-label="Закрити">×</button>
+  <h2 id="preview-title">Попередній перегляд</h2>
+  <form id="preview-form">
+    <label for="preview-password">Пароль</label>
+    <input id="preview-password" type="password" aria-describedby="preview-status" required autofocus>
+    <button class="preview-submit" type="submit">Відкрити кейси</button>
+    <p id="preview-status" class="preview-status" role="status"></p>
+  </form>
+</dialog>
+</body>
+</html>
